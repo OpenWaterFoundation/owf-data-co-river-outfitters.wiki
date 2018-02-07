@@ -1,0 +1,4 @@
+This repository contains the [Open Water Foundation (OWF)](http://openwaterfoundation.org) dataset for Colorado River Outfitters.  The goal of this dataset is to establish an inventory of outfitters, in order to indicate the level of recreational use and to potentially connect this information to river data, such as flows.
+This is a foundational dataset that provides unique identifiers and other data for river outfitters and the identifiers can be used to link other datasets, such as the [Source Water Route Framework](http://cdss.state.co.us/GIS/Pages/AllGISData.aspx).
+OWF has created and is maintaining this dataset to facilitate work on various data analysis and visualization projects in Colorado.  **Note that this work is initially focused on the South Platte Basin and, in particular, those outfitters that operate on Clear Creek and the Cache la Poudre River.  The dataset will continue to be filled in as time and resources permit.** 
+
